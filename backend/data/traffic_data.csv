@@ -1,0 +1,115 @@
+location,violationType,severity,timestamp,latitude,longitude,city,state,vehicleType,weather,roadCondition
+MG Road,Bangalore,Speeding,4,2024-03-22 18:30:00,12.9716,77.5946,Bangalore,Karnataka,Car,Clear,Dry
+Sector 21,Delhi,Signal Jump,5,2024-03-22 18:35:00,28.7041,77.1025,Delhi,Delhi,Bike,Clear,Dry
+Bandra-Worli,Mumbai,Over Speeding,4,2024-03-22 18:40:00,19.0760,72.8777,Mumbai,Maharashtra,Car,Humid,Dry
+T Nagar,Chennai,No Helmet,3,2024-03-22 18:45:00,13.0827,80.2707,Chennai,Tamil Nadu,Bike,Hot,Dry
+Esplanade,Kolkata,Wrong Parking,2,2024-03-22 18:50:00,22.5726,88.3639,Kolkata,West Bengal,Car,Clear,Dry
+Hitec City,Hyderabad,Speeding,4,2024-03-22 18:55:00,17.3850,78.4867,Hyderabad,Telangana,Car,Clear,Dry
+Pune Station,Pune,Signal Violation,3,2024-03-22 19:00:00,18.5204,73.8567,Pune,Maharashtra,Bike,Clear,Dry
+SG Highway,Ahmedabad,Over Speeding,4,2024-03-22 19:05:00,23.0225,72.5714,Ahmedabad,Gujarat,Car,Hot,Dry
+Connaught Place,Delhi,Parking Violation,2,2024-03-22 19:10:00,28.6328,77.2197,Delhi,Delhi,Car,Clear,Dry
+Silk Board,Bangalore,Traffic Rule Break,3,2024-03-22 19:15:00,12.9141,77.6093,Bangalore,Karnataka,Bike,Clear,Dry
+Andheri,Mumbai,No Seat Belt,3,2024-03-22 19:20:00,19.1193,72.8464,Mumbai,Maharashtra,Car,Humid,Dry
+Marina Beach,Chennai,Speeding,4,2024-03-22 19:25:00,13.0475,80.2894,Chennai,Tamil Nadu,Car,Hot,Dry
+Howrah Bridge,Kolkata,Over Loading,3,2024-03-22 19:30:00,22.5750,88.3495,Kolkata,West Bengal,Truck,Clear,Dry
+Gachibowli,Hyderabad,Signal Jump,5,2024-03-22 19:35:00,17.4320,78.3570,Hyderabad,Telangana,Bike,Clear,Dry
+Koregaon Park,Pune,Drunk Driving,5,2024-03-22 19:40:00,18.5314,73.8446,Pune,Maharashtra,Car,Clear,Dry
+Sabarmati,Ahmedabad,No Helmet,3,2024-03-22 19:45:00,23.0300,72.5800,Ahmedabad,Gujarat,Bike,Hot,Dry
+India Gate,Delhi,Speeding,4,2024-03-22 19:50:00,28.6100,77.2300,Delhi,Delhi,Car,Clear,Dry
+Electronic City,Bangalore,Traffic Violation,3,2024-03-22 19:55:00,12.8399,77.6770,Bangalore,Karnataka,Car,Clear,Dry
+Dadar,Mumbai,Wrong Side Driving,4,2024-03-22 20:00:00,19.0170,72.8560,Mumbai,Maharashtra,Bike,Humid,Dry
+Tambaram,Chennai,Parking Violation,2,2024-03-22 20:05:00,12.9251,80.1225,Chennai,Tamil Nadu,Car,Hot,Dry
+Park Street,Kolkata,No License,4,2024-03-22 20:10:00,22.5580,88.3520,Kolkata,West Bengal,Bike,Clear,Dry
+Banjara Hills,Hyderabad,Over Speeding,4,2024-03-22 20:15:00,17.4170,78.4520,Hyderabad,Telangana,Car,Clear,Dry
+Shivajinagar,Pune,Signal Violation,3,2024-03-22 20:20:00,18.5300,73.8470,Pune,Maharashtra,Bike,Clear,Dry
+Navrangpura,Ahmedabad,Traffic Rule Break,3,2024-03-22 20:25:00,23.0300,72.5800,Ahmedabad,Gujarat,Car,Hot,Dry
+Karol Bagh,Delhi,No Helmet,3,2024-03-22 20:30:00,28.6500,77.1800,Delhi,Delhi,Bike,Clear,Dry
+Whitefield,Bangalore,Speeding,4,2024-03-22 20:35:00,12.9690,77.7480,Bangalore,Karnataka,Car,Clear,Dry
+Juhu,Mumbai,Parking Violation,2,2024-03-22 20:40:00,19.1070,72.8260,Mumbai,Maharashtra,Car,Humid,Dry
+Anna Salai,Chennai,Signal Jump,5,2024-03-22 20:45:00,13.0600,80.2500,Chennai,Tamil Nadu,Bike,Hot,Dry
+Salt Lake,Kolkata,Over Speeding,4,2024-03-22 20:50:00,22.5800,88.4200,Kolkata,West Bengal,Car,Clear,Dry
+Secunderabad,Hyderabad,No Seat Belt,3,2024-03-22 20:55:00,17.4400,78.5000,Hyderabad,Telangana,Car,Clear,Dry
+Katraj,Pune,Traffic Violation,3,2024-03-22 21:00:00,18.4500,73.8500,Pune,Maharashtra,Bike,Clear,Dry
+Maninagar,Ahmedabad,Wrong Parking,2,2024-03-22 21:05:00,23.0400,72.5900,Ahmedabad,Gujarat,Car,Hot,Dry
+Lajpat Nagar,Delhi,Drunk Driving,5,2024-03-22 21:10:00,28.5700,77.2400,Delhi,Delhi,Car,Clear,Dry
+HSR Layout,Bangalore,Signal Violation,3,2024-03-22 21:15:00,12.9100,77.6400,Bangalore,Karnataka,Bike,Clear,Dry
+Bandra,Mumbai,Over Loading,3,2024-03-22 21:20:00,19.0600,72.8360,Mumbai,Maharashtra,Truck,Humid,Dry
+Guindy,Chennai,No Helmet,3,2024-03-22 21:25:00,13.0100,80.2100,Chennai,Tamil Nadu,Bike,Hot,Dry
+Dumdum,Kolkata,Speeding,4,2024-03-22 21:30:00,22.6500,88.3900,Kolkata,West Bengal,Car,Clear,Dry
+Madhapur,Hyderabad,Traffic Rule Break,3,2024-03-22 21:35:00,17.4500,78.3900,Hyderabad,Telangana,Car,Clear,Dry
+Camp,Pune,Parking Violation,2,2024-03-22 21:40:00,18.5200,73.8600,Pune,Maharashtra,Car,Clear,Dry
+Bopal,Ahmedabad,Signal Jump,5,2024-03-22 21:45:00,23.0500,72.6000,Ahmedabad,Gujarat,Bike,Hot,Dry
+Rohini,Delhi,No License,4,2024-03-22 21:50:00,28.7300,77.0600,Delhi,Delhi,Bike,Clear,Dry
+Koramangala,Bangalore,Over Speeding,4,2024-03-22 21:55:00,12.9300,77.6200,Bangalore,Karnataka,Car,Clear,Dry
+Worli,Mumbai,Wrong Side Driving,4,2024-03-22 22:00:00,19.0150,72.8150,Mumbai,Maharashtra,Bike,Humid,Dry
+Mylapore,Chennai,Traffic Violation,3,2024-03-22 22:05:00,13.0300,80.2700,Chennai,Tamil Nadu,Car,Hot,Dry
+Behala,Kolkata,No Seat Belt,3,2024-03-22 22:10:00,22.5100,88.3100,Kolkata,West Bengal,Car,Clear,Dry
+Kukatpally,Hyderabad,Speeding,4,2024-03-22 22:15:00,17.4900,78.4100,Hyderabad,Telangana,Car,Clear,Dry
+Kothrud,Pune,Signal Violation,3,2024-03-22 22:20:00,18.5100,73.8300,Pune,Maharashtra,Bike,Clear,Dry
+Vastrapur,Ahmedabad,Parking Violation,2,2024-03-22 22:25:00,23.0350,72.5850,Ahmedabad,Gujarat,Car,Hot,Dry
+Dwarka,Delhi,No Helmet,3,2024-03-22 22:30:00,28.6100,77.0300,Delhi,Delhi,Bike,Clear,Dry
+Indiranagar,Bangalore,Drunk Driving,5,2024-03-22 22:35:00,12.9700,77.6400,Bangalore,Karnataka,Car,Clear,Dry
+Chembur,Mumbai,Over Speeding,4,2024-03-22 22:40:00,19.0500,72.9000,Mumbai,Maharashtra,Car,Humid,Dry
+T Nagar,Chennai,Signal Jump,5,2024-03-22 22:45:00,13.0400,80.2300,Chennai,Tamil Nadu,Bike,Hot,Dry
+New Town,Kolkata,Traffic Rule Break,3,2024-03-22 22:50:00,22.6000,88.4700,Kolkata,West Bengal,Car,Clear,Dry
+Nampally,Hyderabad,No License,4,2024-03-22 22:55:00,17.3900,78.4800,Hyderabad,Telangana,Bike,Clear,Dry
+Aundh,Pune,Wrong Parking,2,2024-03-22 23:00:00,18.5600,73.8100,Pune,Maharashtra,Car,Clear,Dry
+Satellite,Ahmedabad,Over Loading,3,2024-03-22 23:05:00,23.0250,72.5750,Ahmedabad,Gujarat,Truck,Hot,Dry
+Vasant Kunj,Delhi,No Seat Belt,3,2024-03-22 23:10:00,28.5300,77.1500,Delhi,Delhi,Car,Clear,Dry
+Jayanagar,Bangalore,Speeding,4,2024-03-22 23:15:00,12.9200,77.5800,Bangalore,Karnataka,Car,Clear,Dry
+Goregaon,Mumbai,Signal Violation,3,2024-03-22 23:20:00,19.1700,72.8600,Mumbai,Maharashtra,Bike,Humid,Dry
+Nungambakkam,Chennai,Traffic Violation,3,2024-03-22 23:25:00,13.0600,80.2300,Chennai,Tamil Nadu,Car,Hot,Dry
+Ballygunge,Kolkata,No Helmet,3,2024-03-22 23:30:00,22.5300,88.3400,Kolkata,West Bengal,Bike,Clear,Dry
+Lingampally,Hyderabad,Parking Violation,2,2024-03-22 23:35:00,17.4200,78.5200,Hyderabad,Telangana,Car,Clear,Dry
+Wakad,Pune,Signal Jump,5,2024-03-22 23:40:00,18.6000,73.7700,Pune,Maharashtra,Bike,Clear,Dry
+Gandhinagar,Ahmedabad,Wrong Side Driving,4,2024-03-22 23:45:00,23.2200,72.6300,Ahmedabad,Gujarat,Bike,Hot,Dry
+Greater Kailash,Delhi,No License,4,2024-03-22 23:50:00,28.5400,77.2400,Delhi,Delhi,Bike,Clear,Dry
+Basavangudi,Bangalore,Over Speeding,4,2024-03-22 23:55:00,12.9500,77.5700,Bangalore,Karnataka,Car,Clear,Dry
+Vikhroli,Mumbai,Drunk Driving,5,2024-03-22 00:00:00,19.1200,72.9400,Mumbai,Maharashtra,Car,Humid,Dry
+Adyar,Chennai,Signal Violation,3,2024-03-22 00:05:00,13.0100,80.2600,Chennai,Tamil Nadu,Bike,Hot,Dry
+Jadavpur,Kolkata,Traffic Rule Break,3,2024-03-22 00:10:00,22.5000,88.3700,Kolkata,West Bengal,Car,Clear,Dry
+Malkajgiri,Hyderabad,No Seat Belt,3,2024-03-22 00:15:00,17.4700,78.5500,Hyderabad,Telangana,Car,Clear,Dry
+Pimpri,Pune,Speeding,4,2024-03-22 00:20:00,18.6300,73.8000,Pune,Maharashtra,Car,Clear,Dry
+Bodakdev,Ahmedabad,Parking Violation,2,2024-03-22 00:25:00,23.0400,72.5200,Ahmedabad,Gujarat,Car,Hot,Dry
+Saket,Delhi,No Helmet,3,2024-03-22 00:30:00,28.5200,77.2000,Delhi,Delhi,Bike,Clear,Dry
+Malleswaram,Bangalore,Signal Jump,5,2024-03-22 00:35:00,13.0100,77.5600,Bangalore,Karnataka,Bike,Clear,Dry
+Ghatkopar,Mumbai,Over Speeding,4,2024-03-22 00:40:00,19.0800,72.9100,Mumbai,Maharashtra,Car,Humid,Dry
+Mylapore,Chennai,Traffic Violation,3,2024-03-22 00:45:00,13.0300,80.2700,Chennai,Tamil Nadu,Car,Hot,Dry
+Shyambazar,Kolkata,No License,4,2024-03-22 00:50:00,22.6200,88.3600,Kolkata,West Bengal,Bike,Clear,Dry
+Chandanagar,Hyderabad,Wrong Parking,2,2024-03-22 00:55:00,17.4900,78.3600,Hyderabad,Telangana,Car,Clear,Dry
+Chinchwad,Pune,Over Loading,3,2024-03-22 01:00:00,18.6400,73.7900,Pune,Maharashtra,Truck,Clear,Dry
+Navrangpura,Ahmedabad,No Seat Belt,3,2024-03-22 01:05:00,23.0300,72.5800,Ahmedabad,Gujarat,Car,Hot,Dry
+Hauz Khas,Delhi,Speeding,4,2024-03-22 01:10:00,28.5500,77.1900,Delhi,Delhi,Car,Clear,Dry
+Rajajinagar,Bangalore,Signal Violation,3,2024-03-22 01:15:00,12.9800,77.5500,Bangalore,Karnataka,Bike,Clear,Dry
+Kurla,Mumbai,Traffic Rule Break,3,2024-03-22 01:20:00,19.0600,72.8800,Mumbai,Maharashtra,Car,Humid,Dry
+Triplicane,Chennai,No Helmet,3,2024-03-22 01:25:00,13.0800,80.2800,Chennai,Tamil Nadu,Bike,Hot,Dry
+Dum Dum,Kolkata,Drunk Driving,5,2024-03-22 01:30:00,22.6500,88.3900,Kolkata,West Bengal,Car,Clear,Dry
+Alwal,Hyderabad,Parking Violation,2,2024-03-22 01:35:00,17.5000,78.5300,Hyderabad,Telangana,Car,Clear,Dry
+Bhosari,Pune,Signal Jump,5,2024-03-22 01:40:00,18.6300,73.8500,Pune,Maharashtra,Bike,Clear,Dry
+Ambawadi,Ahmedabad,Wrong Side Driving,4,2024-03-22 01:45:00,23.0500,72.5900,Ahmedabad,Gujarat,Bike,Hot,Dry
+Green Park,Delhi,No License,4,2024-03-22 01:50:00,28.5600,77.2000,Delhi,Delhi,Bike,Clear,Dry
+Yelahanka,Bangalore,Over Speeding,4,2024-03-22 01:55:00,13.1000,77.6000,Bangalore,Karnataka,Car,Clear,Dry
+Vile Parle,Mumbai,No Seat Belt,3,2024-03-22 02:00:00,19.1000,72.8300,Mumbai,Maharashtra,Car,Humid,Dry
+Royapettah,Chennai,Traffic Violation,3,2024-03-22 02:05:00,13.0500,80.2600,Chennai,Tamil Nadu,Car,Hot,Dry
+Baranagar,Kolkata,Speeding,4,2024-03-22 02:10:00,22.6600,88.3800,Kolkata,West Bengal,Car,Clear,Dry
+Quthbullapur,Hyderabad,Signal Violation,3,2024-03-22 02:15:00,17.4800,78.4200,Hyderabad,Telangana,Bike,Clear,Dry
+Lonavla,Pune,Parking Violation,2,2024-03-22 02:20:00,18.7500,73.4100,Pune,Maharashtra,Car,Clear,Dry
+Paldi,Ahmedabad,No Helmet,3,2024-03-22 02:25:00,23.0200,72.5600,Ahmedabad,Gujarat,Bike,Hot,Dry
+Lajpat Nagar,Delhi,Signal Jump,5,2024-03-22 02:30:00,28.5700,77.2400,Delhi,Delhi,Bike,Clear,Dry
+Hebbal,Bangalore,Traffic Rule Break,3,2024-03-22 02:35:00,13.0500,77.6000,Bangalore,Karnataka,Car,Clear,Dry
+Sion,Mumbai,Over Speeding,4,2024-03-22 02:40:00,19.0450,72.8467,Mumbai,Maharashtra,Car,Humid,Dry
+Kilpauk,Chennai,No License,4,2024-03-22 02:45:00,13.0800,80.2500,Chennai,Tamil Nadu,Bike,Hot,Dry
+Barasat,Kolkata,Wrong Parking,2,2024-03-22 02:50:00,22.7200,88.4800,Kolkata,West Bengal,Car,Clear,Dry
+Hayathnagar,Hyderabad,Over Loading,3,2024-03-22 02:55:00,17.3200,78.5600,Hyderabad,Telangana,Truck,Clear,Dry
+Talegaon,Pune,No Seat Belt,3,2024-03-22 03:00:00,18.7500,73.6800,Pune,Maharashtra,Car,Clear,Dry
+Naroda,Ahmedabad,Speeding,4,2024-03-22 03:05:00,23.0800,72.6200,Ahmedabad,Gujarat,Car,Hot,Dry
+Preet Vihar,Delhi,Drunk Driving,5,2024-03-22 03:10:00,28.6300,77.3000,Delhi,Delhi,Car,Clear,Dry
+Kengeri,Bangalore,Signal Violation,3,2024-03-22 03:15:00,12.9000,77.4700,Bangalore,Karnataka,Bike,Clear,Dry
+Thane,Mumbai,Traffic Rule Break,3,2024-03-22 03:20:00,19.2000,72.9700,Mumbai,Maharashtra,Car,Humid,Dry
+T Nagar,Chennai,No Helmet,3,2024-03-22 03:25:00,13.0400,80.2300,Chennai,Tamil Nadu,Bike,Hot,Dry
+Madhyamgram,Kolkata,Parking Violation,2,2024-03-22 03:30:00,22.7000,88.4500,Kolkata,West Bengal,Car,Clear,Dry
+Sainikpuri,Hyderabad,Signal Jump,5,2024-03-22 03:35:00,17.4600,78.5400,Hyderabad,Telangana,Bike,Clear,Dry
+Dehu Road,Pune,Wrong Side Driving,4,2024-03-22 03:40:00,18.7200,73.7200,Pune,Maharashtra,Bike,Clear,Dry
+Vastral,Ahmedabad,No License,4,2024-03-22 03:45:00,23.0600,72.6400,Ahmedabad,Gujarat,Bike,Hot,Dry
+Mayur Vihar,Delhi,Over Speeding,4,2024-03-22 03:50:00,28.6000,77.2900,Delhi,Delhi,Car,Clear,Dry
+Electronic City,Bangalore,No Seat Belt,3,2024-03-22 03:55:00,12.8399,77.6770,Bangalore,Karnataka,Car,Clear,Dry

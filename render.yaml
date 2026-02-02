@@ -1,0 +1,25 @@
+services:
+  # Backend Service
+  - type: web
+    name: ai-traffic-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+    healthCheckPath: /api/health
+
+  # Frontend Service (if deploying separately)
+  - type: web
+    name: ai-traffic-frontend
+    env: static
+    rootDir: frontend
+    buildCommand: npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://ai-traffic-backend.onrender.com/api
